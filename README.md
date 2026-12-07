@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GörevAkış — AhsaTech Kurum İçi Proje ve Görev Yönetimi Sistemi
 
 **BZ 313 Ekip 9 — %100 Kurum İçi (Self-Hosted) Modüler Monolit & Flutter Web/Mobile**
@@ -98,3 +99,6 @@ docker compose -f infra/docker-compose.yml exec -T db sh /scripts/backup.sh
 # Yedekten geri yukleme ve 9 tablo dogrulamasi
 docker compose -f infra/docker-compose.yml exec -T db sh /scripts/restore.sh /backups/<yedek_dosyasi>.sql.gz [hedef_db]
 ```
+=======
+WORK DISTRIBUTION PROJECT
+>>>>>>> origin/main
