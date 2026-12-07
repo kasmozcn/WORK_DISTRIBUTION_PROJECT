@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Edit|Write|Bash",
+        "command": "python -c \"import sys, json; data=sys.stdin.read(); blocked=['.env\\\"', '/.env', '\\\\.env', 'firebase_messaging', 'aws-sdk', 'googleapis']; found=[b for b in blocked if b in data and '.env.example' not in data]; sys.exit(2 if found else 0)\""
+      }
+    ]
+  }
+}
